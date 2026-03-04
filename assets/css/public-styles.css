@@ -1,0 +1,203 @@
+/**
+ * HubSpotX Public Styles
+ */
+
+.hubspotx-blog-grid {
+    display: grid;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.hubspotx-columns-1 {
+    grid-template-columns: 1fr;
+}
+
+.hubspotx-columns-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.hubspotx-columns-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.hubspotx-columns-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 991px) {
+    .hubspotx-blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .hubspotx-blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.hubspotx-blog-item {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.hubspotx-blog-item:hover {
+    transform: translateY(-5px);
+}
+
+.hubspotx-blog-thumbnail {
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.hubspotx-blog-thumbnail img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease;
+}
+
+.hubspotx-blog-item:hover .hubspotx-blog-thumbnail img {
+    transform: scale(1.05);
+}
+
+.hubspotx-blog-meta-top {
+    margin-bottom: 10px;
+}
+
+.hubspotx-blog-category {
+    font-size: 13px;
+    color: #666;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.hubspotx-blog-title {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.hubspotx-blog-title a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.hubspotx-blog-title a:hover {
+    color: #004a99;
+}
+
+.hubspotx-blog-meta-bottom {
+    font-size: 14px;
+    color: #888;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 10px;
+}
+
+.hubspotx-blog-sep {
+    margin: 0 5px;
+}
+
+.hubspotx-pagination {
+    margin-top: 24px;
+    display: inline-flex;
+    align-items: stretch;
+    border: 1px solid #cfd5dc;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.hubspotx-page-item {
+    display: flex;
+}
+
+.hubspotx-page-item + .hubspotx-page-item {
+    border-left: 1px solid #d7dce2;
+}
+
+.hubspotx-page-item a,
+.hubspotx-page-item span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 56px;
+    height: 52px;
+    padding: 0 20px;
+    background: #fff;
+    color: #1f2937;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.hubspotx-page-item .current {
+    background: #f2f0ff;
+    color: #6f42d8;
+}
+
+.hubspotx-page-item a:hover {
+    background: #f8fafc;
+    color: #111827;
+}
+
+.hubspotx-page-item .dots {
+    color: #6b7280;
+}
+
+.hubspotx-page-item .prev,
+.hubspotx-page-item .next {
+    min-width: 128px;
+}
+
+.hubspotx-page-item .prev::before,
+.hubspotx-page-item .next::after {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #7c4de1;
+    border-radius: 999px;
+    color: #7c4de1;
+    font-size: 12px;
+    line-height: 1;
+}
+
+.hubspotx-page-item .prev::before {
+    content: "\2190";
+    margin-right: 10px;
+}
+
+.hubspotx-page-item .next::after {
+    content: "\2192";
+    margin-left: 10px;
+}
+
+@media (max-width: 640px) {
+    .hubspotx-pagination {
+        width: 100%;
+        overflow-x: auto;
+        border-radius: 10px;
+    }
+
+    .hubspotx-page-item .prev,
+    .hubspotx-page-item .next {
+        min-width: 98px;
+        padding: 0 12px;
+    }
+
+    .hubspotx-page-item a,
+    .hubspotx-page-item span {
+        min-width: 46px;
+        height: 46px;
+        padding: 0 12px;
+    }
+}
